@@ -2,6 +2,20 @@
 
 A finance software with the aim of creating self awareness of finances and helping people manage it.
 
+1. Project Description
+The Student Budget Management System is a software application designed to help students manage their money more effectively. The application allows students to record their income, monitor their spending and keep track of their remaining balance. It provides a simple and organised way for students to manage their finances without having to calculate everything manually. The system is designed with students in mind, making it easy to use and understand.
+2. Project Purpose
+The main purpose of the Student Budget Management System is to help students develop better money management habits. Many students find it difficult to manage their finances because of expenses such as food, transport, accommodation and other personal needs. This application aims to make budgeting easier by allowing users to monitor how much money they receive and how much they spend. It also helps students become more aware of their spending habits and make better financial decisions.
+3. Main Features
+The application includes several features to help students manage their finances:
+•	Income Tracking: Allows users to record money they receive, such as student loans, part-time jobs or other sources of income.
+•	Expense Tracking: Allows users to record their daily expenses and monitor where their money goes.
+•	Balance Management: Automatically calculates the remaining balance after income and expenses have been recorded.
+•	Transaction History: Allows users to view their previous income and expenses.
+•	Budget Monitoring: Helps users keep track of their spending and stay within their planned budget.
+•	User-Friendly Interface: Provides a simple and easy-to-understand layout so students can navigate the application without difficulty.
+4. Limitations
+Although the Student Budget Management System provides useful budgeting features, it may have some limitations. Firstly, users must manually enter their income and expenses, which means incorrect information may affect the accuracy of their balance. Secondly, the application may not connect directly to users’ bank accounts, meaning transactions cannot be automatically updated. Another limitation is that the system depends on users regularly updating their financial information. If users forget to record their spending, the balance displayed may not be accurate. Finally, the application may have limited features compared to professional banking and financial management applications.
 ## Manual and Automated Testing
 
 ### Manual Testing
