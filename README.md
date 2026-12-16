@@ -19,9 +19,7 @@ Although the Student Budget Management System provides useful budgeting features
 
 TECHNICAL REQUIREMENTS 
 
-The student budget management system requires several software tools to operate effectively. Python is the main programming language used to develop the applications backend functions including users' registration, login authentication, income and expense recording, and a financial summary. 
-
-       Google collab was used during development because it provides an online environment where python can be written, executed and tested without needing a code editor installed. Streamlit was used to develop the graphic interface, allowing users to interact with the application through a web browser rather than a command line interface 
+The student budget management system requires several software tools to operate effectively. Python is the main programming language used to develop the applications backend functions including users' registration, login authentication, income and expense recording, and a financial summary. Google collab was used during development because it provides an online environment where python can be written, executed and tested without needing a code editor installed. Streamlit was used to develop the graphic interface, allowing users to interact with the application through a web browser rather than a command line interface 
 
  To run the application locally, users ae recommended to have python 3.10 installed together with a streamlit library. A stable internet connection is required when using google collab 
 
